@@ -9,7 +9,7 @@ I build business systems and websites, mostly Arabic-first: law-firm software, a
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://matn-net.vercel.app"><img src="assets/matn.webp" width="100%" alt="Matn home page"></a>
+<a href="https://matn-net.vercel.app"><img src="assets/matn-blue.webp" width="100%" alt="Matn home page"></a>
 <p>A CRM and ERP for Saudi law firms. Covers cases, hearings, contracts, invoices and payroll, with Hijri dates, role-based permissions, a client portal and an Arabic and English interface.</p>
 <p><sub>Next.js 16 · React 19 · TypeScript · PostgreSQL</sub></p>
 <p><a href="https://matn-net.vercel.app"><b>Visit Matn</b></a></p>
