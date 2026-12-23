@@ -10,7 +10,7 @@ I build business systems and websites, mostly Arabic-first: law-firm software, a
 <tr>
 <td width="50%" valign="top">
 <a href="https://matn-net.vercel.app"><img src="assets/matn.webp" width="100%" alt="Matn home page"></a>
-<p>A CRM and ERP for Saudi law firms. Covers cases, hearings, contracts, invoices and payroll, with Hijri dates, role-based permissions and a client portal.</p>
+<p>A CRM and ERP for Saudi law firms. Covers cases, hearings, contracts, invoices and payroll, with Hijri dates, role-based permissions, a client portal and an Arabic and English interface.</p>
 <p><sub>Next.js 16 · React 19 · TypeScript · PostgreSQL</sub></p>
 <p><a href="https://matn-net.vercel.app"><b>Visit Matn</b></a></p>
 </td>
@@ -47,6 +47,20 @@ I build business systems and websites, mostly Arabic-first: law-firm software, a
 <p>Portfolio for a content creator and copywriter. Reels, brand pages and PDF readers sit in one place, and the contact form reaches her inbox.</p>
 <p><sub>HTML · CSS · JavaScript · Node.js</sub></p>
 <p><a href="https://hanaehab.vercel.app"><b>Visit Hana's portfolio</b></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://youssefstamer.vercel.app"><img src="assets/yousef.webp" width="100%" alt="Yousef Tamer portfolio home page"></a>
+<p>Portfolio for a Cairo videographer. Every brand has its own page with videos that play in place and open in full quality.</p>
+<p><sub>HTML · CSS · JavaScript · Node.js</sub></p>
+<p><a href="https://youssefstamer.vercel.app"><b>Visit Yousef's portfolio</b></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://omaremad212.vercel.app"><img src="assets/omar.webp" width="100%" alt="Omar Emad portfolio home page"></a>
+<p>My own portfolio, with a case study for each project, category filters, light and dark themes and a contact form.</p>
+<p><sub>HTML · CSS · JavaScript · Python</sub></p>
+<p><a href="https://omaremad212.vercel.app"><b>Visit my portfolio</b></a></p>
 </td>
 </tr>
 </table>
